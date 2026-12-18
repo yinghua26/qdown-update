@@ -1,6 +1,7 @@
 {
-  "version": "1.0.1",
-  "package_url": "https://gitee.com/ying-xuhua/qdown-update/releases/download/v1.0.2/update.zip",
-  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-  "release_notes": "占位文件，正式发版时替换"
+  "version": "1.0.2",
+  "package_url": "https://github.com/yinghua26/qdown-update/releases/download/v1.0.2/Qdown-update-1.0.2.zip",
+  "sha256": "61b7cb69297735c787b1899eb4851fa05da653d995a861d15b17d86ce076df68",
+  "release_notes": "优化平台登录、Fresh cookies 处理、批量下载和黑窗口问题；登录成功后自动记住状态；启用在线增量更新。",
+  "minimum_version": "1.0.1"
 }
